@@ -5,9 +5,9 @@
 
 // ------------------------- Database ----------------------------------
 define('DB_HOST', 'sql200.infinityfree.com');
-define('DB_NAME', 'if0_43110289_Portfolio');
-define('DB_USER', 'if0_43110289');
-define('DB_PASS', 'Ramakanta12345');
+define('DB_NAME', '');
+define('DB_USER', '');
+define('DB_PASS', '');
 
 // ------------------------- App ---------------------------------------
 define('APP_NAME',     'Portfolio Website');
@@ -22,12 +22,12 @@ define('SMTP_HOST',      'smtp.gmail.com');
 define('SMTP_PORT',      587);
 define('SMTP_SECURE',    'tls');           
 define('SMTP_USER',      'ramakantgahan@gmail.com');
-define('SMTP_PASS',      'heatplbxuafypgha');   
+define('SMTP_PASS',      '');   
 define('SMTP_FROM',      'ramakantgahan@gmail.com');
 define('SMTP_FROM_NAME', 'Portfolio Website');
 
 // ------------------------- Third party -------------------------------
-define('GEOAPIFY_KEY', '942ee4681c84402895eb713c1228507a');
+define('GEOAPIFY_KEY', '');
 
 // ------------------------- Runtime -----------------------------------
 date_default_timezone_set(APP_TIMEZONE);
